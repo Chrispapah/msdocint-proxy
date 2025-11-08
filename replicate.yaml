@@ -1,0 +1,11 @@
+name: your-username/msdocint-proxy
+description: OCR via Microsoft Document Intelligence (proxy to Azure)
+runtime: python
+entrypoint: handler.py:handler
+
+inputs:
+  image_url:
+    type: string
+    description: Public URL of the image or PDF to analyze
+outputs:
+  type: dict
